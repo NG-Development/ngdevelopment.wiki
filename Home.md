@@ -8,9 +8,11 @@ Responsibility of textual and graphical interface of antennas will shared amongs
 James
 * Responsible mouse controls to manipulate imported 3D models for visualization purposes.
 * Responsible for support of OpenFlight file format as well as the ISO standard XML-based file format.
+
 Dalton	
 * Responsible smooth motion and no noticeable stutters on faceted SUT models with at least 10,000 facets.
 * Responsible for importation of antenna position/orientation files in basic text, CSV, and XML formats.
+
 Thomas
 * Responsible for the proper position and orientation of antennas following the importing process.
 * Responsible for the text display of position and orientation of the imported antennas.
