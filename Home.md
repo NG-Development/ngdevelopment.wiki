@@ -22,7 +22,7 @@ Thomas
 
 **MVP:** "When I open the application I have the ability to import 2D/3D models and place my own antennas on the plane. I can rotate and scale these models through mouse movements. I can also see the position and orientation of the antennas place on the aircraft via a text box display."
  
-**Integration with NG’s AVT: **"I can integrate this with Northrop Grumman's current AVT."
+**Integration with NG's AVT:** "I can integrate this with Northrop Grumman's current AVT."
 
 **Ability to add new antennas:** "I can add new antennas based on my own specifications."
 
