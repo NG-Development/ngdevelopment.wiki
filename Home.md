@@ -3,14 +3,14 @@ Welcome to the ngdevelopment wiki!
 **Team Roles:**
 
 All of us will be working on the GUI together but certain aspects of it will be split accordingly.
-Responsibility of textual and graphical interface of antennas will shared amongst the team
+Responsibility of textual and graphical interface of antennas will be shared amongst the team
 
 James
-* Responsible mouse controls to manipulate imported 3D models for visualization purposes.
+* Responsible for mouse controls to manipulate imported 3D models for visualization purposes.
 * Responsible for support of OpenFlight file format as well as the ISO standard XML-based file format.
 
 Dalton	
-* Responsible smooth motion and no noticeable stutters on faceted SUT models with at least 10,000 facets.
+* Responsible for smooth motion and no noticeable stutters on faceted SUT models with at least 10,000 facets.
 * Responsible for importation of antenna position/orientation files in basic text, CSV, and XML formats.
 
 Thomas
