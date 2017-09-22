@@ -18,7 +18,7 @@ Thomas
 * Responsible for the text display of position and orientation of the imported antennas.
 
 
-**User Stories: **
+**User stories:**
 
 **MVP:** "When I open the application I have the ability to import 2D/3D models and place my own antennas on the plane. I can rotate and scale these models through mouse movements. I can also see the position and orientation of the antennas place on the aircraft via a text box display."
  
