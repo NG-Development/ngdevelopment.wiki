@@ -28,4 +28,6 @@ Thomas
 
 **Modify existing antenna:** "I have the ability to modify an existing antenna via a textual/graphical interface."
 
+**Text box display:** "I can see the position and orientation of the antenna being chosen."
+
 **Drag and drop:** "There is a drag and drop feature that allows me drag an antenna to place onto the aircraft model."
