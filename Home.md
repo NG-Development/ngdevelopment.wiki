@@ -20,7 +20,7 @@ Thomas
 
 **User stories:**
 
-**MVP:** "When I open the application I have the ability to import 2D/3D models and place my own antennas on the plane. I can rotate and scale these models through mouse movements."
+**MVP:** "When I open the application I have the ability to import 2D/3D models and place my own antennas on the plane through a text file. I can rotate and scale these models through mouse movements."
  
 **Integration with NG's AVT:** "I can integrate this with Northrop Grumman's current AVT."
 
