@@ -3,7 +3,7 @@ Welcome to the ngdevelopment wiki!
 **Team Roles:**
 
 All of us will be working on the GUI together but certain aspects of it will be split accordingly.
-Responsibility of textual and graphical interface of antennas will be shared amongst the team
+Responsibility of textual and graphical interface of antennas will be shared amongst the team.
 
 James
 * Responsible for mouse controls to manipulate imported 3D models for visualization purposes.
