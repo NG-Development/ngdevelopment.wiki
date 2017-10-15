@@ -9,10 +9,13 @@ For testing purposes we would like to know if there are certain file formats tha
 When the program is first executed you will be given a window with 3 buttons:
 
 _Import Plane Model_
+
 This opens a new window that allows you to import 3D models.
 
 _Toggle Wireframe Mode_
+
 This changes the view from the standard model to a wireframe model.
 
 _Import Antennas From CSV_
+
 This opens a window that lets you import antennas from a CSV.
