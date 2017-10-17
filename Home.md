@@ -33,4 +33,4 @@ Thomas
 **Drag and drop:** "There is a drag and drop feature that allows me drag an antenna to place onto the aircraft model."
 
 Landing Page:
-https://github.com/NG-Development/ngdevelopment/wiki/Landing
+https://ng-development.github.io/NGdevelopment.github.io/
