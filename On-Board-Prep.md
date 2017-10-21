@@ -22,3 +22,5 @@ On Board Preparation
 
 We've commented most of our code to help you better understand what's going on if you want to read through everything.
 Based on the task you were assigned in class your primary contact will be the person who created the issue on Github and that is who you should assign as the code reviewer. You can contact us via our public ryver [channel](https://cseub.ryver.com/index.html#forums/1171457).
+
+[Landing Page](https://ng-development.github.io/NGDevelopmentLP/)
