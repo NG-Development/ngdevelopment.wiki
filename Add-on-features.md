@@ -1,6 +1,6 @@
 ### Models and Antennas
 
- 1. We have a few sample models for you to look at. You're also free to download your own models, we currently have support for .obj,        .vtk, .stl, and .ply.
+ 1. We have a few sample models for you to look at. You're also free to download your own models, we currently have support for .obj, .stl, and .ply.
  
  2. After you press **File** > **Import Plane Model** you can choose from a couple sample models under the **models** folder. 
  
