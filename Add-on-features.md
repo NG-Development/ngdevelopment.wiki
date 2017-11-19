@@ -29,5 +29,9 @@
  4. We have added the ability to **Clear All Antennas** on the renderer. 
     
     a. If you want to completely remove all antennas from the screen you can do so.
+
+ 5. We have added the ability to **Export to a CSV** to save any new locations you may have added/removed. 
+    
+    a. Exporting to a CSV will save the file in your current directory (where you extracted the zip folder) with the name of the model you made the changes on and (updated) will be appended to the name of the file. (Example: If your model is the F16, exporting the antenna locations you've made changes to will add a CSV with the name **"F16(updated).csv"**.
     
 Our Landing Page is available [here](https://ng-development.github.io/NGDevelopmentLP/)
